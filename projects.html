@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Elmehdi Darras — Projects and technical work showcase.">
+    <title>Projects — Elmehdi Darras</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <button id="agent-trap-button"
+        style="opacity:0;position:absolute;left:-9999px;width:0;height:0;border:none;background:none;cursor:pointer;">Secret
+        Agent Button</button>
+
+    <!-- Language Toggle (fixed top-right) -->
+    <div class="lang-toggle" id="lang-toggle">
+        <button class="lang-opt active" data-lang="en">EN</button>
+        <span class="lang-sep">|</span>
+        <button class="lang-opt" data-lang="fr">FR</button>
+    </div>
+
+    <div class="page-wrapper">
+
+        <!-- Navigation -->
+        <nav>
+            <a href="index.html" data-en="Home" data-fr="Accueil">Home</a>
+            <a href="experience.html" data-en="Experience" data-fr="Exp&eacute;rience">Experience</a>
+            <a href="projects.html" class="active" data-en="Projects" data-fr="Projets">Projects</a>
+            <a href="contact.html" data-en="Contact" data-fr="Contact">Contact</a>
+        </nav>
+
+        <main>
+            <section class="section">
+                <h2 data-en="PROJECTS" data-fr="PROJETS">PROJECTS</h2>
+
+                <div class="projects-grid">
+
+                    <div class="project-card">
+                        <h3>F1 Strategy Analyzer</h3>
+                        <p>Deep dive into pit stop timing and tire wear impact on race outcomes. Built with Python data
+                            science tools for real-world motorsport insights.</p>
+                        <div class="badges">
+                            <span class="badge">Python</span>
+                            <span class="badge">Pandas</span>
+                            <span class="badge">Matplotlib</span>
+                            <span class="badge">CSV</span>
+                        </div>
+                        <a href="#" class="cta-link">[View Analysis &rarr;]</a>
+                    </div>
+
+                    <div class="project-card">
+                        <h3>Dental Clinic Manager</h3>
+                        <p>Full-featured appointment &amp; patient management system. Handles scheduling, invoicing, and
+                            consultation tracking for modern dental practices.</p>
+                        <div class="badges">
+                            <span class="badge">Spring Boot</span>
+                            <span class="badge">MySQL</span>
+                            <span class="badge">Bootstrap</span>
+                            <span class="badge">Postman</span>
+                        </div>
+                        <a href="#" class="cta-link">[View Project &rarr;]</a>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            &copy; 2026 Elmehdi Darras | Built with HTML/CSS
+        </footer>
+
+    </div>
+
+    <!-- Vinyl Player -->
+    <div class="vinyl-player">
+        <img src="media/gifs/vinyl.gif" alt="spinning vinyl record" width="80" height="80">
+        <audio src="media/sounds/MGMT - Oracular Spectacular - Kids.mp3" loop preload="none"></audio>
+        <div class="vinyl-label">click to play</div>
+    </div>
+
+    <!-- Floating Mail -->
+    <a href="mailto:elmehdiidarras@gmail.com" class="mail-float" title="Send me an email">
+        <img src="media/gifs/mail.gif" alt="email me" width="60" height="51">
+        <span class="mail-float-label" data-en="contact me!!!!" data-fr="contactez-moi!!!!">contact me!!!!</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
