@@ -1,0 +1,4 @@
+# Ignore PRD documentation folder
+/PRD/
+PRD/
+*.prd
